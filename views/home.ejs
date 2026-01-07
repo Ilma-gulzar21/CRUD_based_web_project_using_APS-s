@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Page</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<center><h1>ALL POSTS</h1></center>
+  <section class="container">
+    <% for(let post of posts) { %>
+            <div class="card">
+            <img src=" <%= post.image %>" alt="image"/>
+            <h3><%= post.name %> </h3>
+            <p> <%= post.content %> </p>
+          <a href="/posts/<%= post.p_id %>" class="link">See in Details</a>
+
+          <!-- <button class="btn"><a href="/posts/<%=post.p_id %>/edit">edit</a></button> -->
+
+         <form method="post" action="/posts/<%= post.p_id%>?_method=DELETE">
+              <button type="submit" class="btn">Delete</button>
+              <button class="btn"><a href="/posts/<%=post.p_id %>/edit">edit</a></button>
+        </form>
+        
+      </div>
+      <% } %>
+  </section>
+ <a href="/posts/new" class="btn-create">Create new Post →</a>
+</body>
+</html>

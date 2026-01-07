@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #01796daf;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 15px 15px 5px;
+  font-size: 18px;
+}
+
+.card p {
+  padding: 0 10px 15px;
+  font-size: 14px;
+  color: #555;
+}
+.link {
+  display: inline-block;
+  margin: 0 8px 20px;
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn {
+  position: relative;
+  display: inline-block;
+  padding:10px 20px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #01796daf);
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;         
+  transition: all 0.3s ease;
+}
+h1 {
+  margin-bottom: 80px;
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  margin: 40px 0;
+
+  text-shadow:
+    0 1px 0 #ccc,
+    0 2px 0 #bbb,
+    0 3px 0 #aaa,
+    0 4px 0 #999,
+    0 8px 15px rgba(0,0,0,0.35);
+}
+.btn a{
+   color: #fff;
+   text-decoration: none;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+.link:hover {
+  text-decoration: underline;
+}
+.btn-create {
+  display: block;         
+  width: 80%;      
+  margin: 20px auto 0;     
+  padding: 12px 0;         
+  background-color: #ffffff;
+  color: #01796daf;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.btn-create:hover {
+  background-color: #006ca5;
+  color:#ffffff;
+}

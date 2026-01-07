@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "method-override": "^3.0.0",
+    "multer": "^2.0.2",
+    "uuid": "^13.0.0"
+  }
+}

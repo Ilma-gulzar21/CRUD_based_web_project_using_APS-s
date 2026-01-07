@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post</title>
+    <link rel="stylesheet" href="/style2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- <div class="left-side">
+                <img src="https://thumbs.dreamstime.com/b/striking-abstract-background-featuring-dynamic-flowing-wave-like-structure-d-rendered-form-exhibits-beautiful-gradient-406097623.jpg" alt="Background Image">
+            </div> -->
+            <div class="right-side">
+                <form method="post" action="/posts" enctype="multipart/form-data">
+                    <div class="input-group">
+                         <label for="name">NAME</label>
+                        <input type="text" id="name" placeholder="Enter your name" name="username">
+                    </div>
+                    <div class="input-group">
+                        <label for="content">Caption:</label>
+                        <textarea id="content" placeholder="Enter your post content" name="content"></textarea>
+                    </div>
+
+                       <div class="input-group">
+                         <label for="photo">Upload image</label>
+                        <input type="file" id="photo" name="photo" placeholder="photo upload" accept ="image/*">
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
